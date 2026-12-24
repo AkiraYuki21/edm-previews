@@ -148,68 +148,68 @@ if (reversed == null) { reversed = false; }
 	this.shape_12.setTransform(-83.45,-28.8);
 
 	this.shape_13 = new cjs.Shape();
-	this.shape_13.graphics.f("#FFFFFF").s().p("AgTBOQgIgCgIgDQgJgDgGgEIgOgKIAfghQAGAGAIAFQAJAEAJAAQADAAAEgCQAEgBAAgEIgCgEIgDgDIgIgEIgNgEIgPgGQgGgDgGgGQgFgDgDgIQgEgHAAgKQAAgOAGgKQAGgJAJgGQAJgHALgCQALgDAKAAQAPAAAQAFQAPAGAMALIggAgQgFgGgHgEQgIgDgGAAQgFAAgDABQgDACAAAEQAAADADACIALAEIARAGQAJADAHAGQAIAFAFAHQAEAIAAALQABAOgGAKQgFALgJAGQgJAGgLAEQgLADgLAAIgSgBg");
-	this.shape_13.setTransform(117.45,-50.7);
+	this.shape_13.graphics.f("#FFFFFF").s().p("AgTBOQgIgCgIgDQgJgDgGgEIgOgKIAfghQAFAGAJAFQAJAEAJAAQADAAAEgCQAEgBgBgEIgBgEIgDgDIgIgEIgNgEIgOgGQgIgDgFgGQgGgDgDgIQgDgHAAgKQABgOAFgKQAGgJAJgGQAJgHALgCQALgDAKAAQAPAAAPAFQAQAGALALIgfAgQgFgGgHgEQgIgDgGAAQgFAAgDABQgDACAAAEQAAADADACIALAEIARAGQAJADAHAGQAIAFAEAHQAGAIAAALQgBAOgFAKQgGALgIAGQgJAGgLAEQgLADgLAAIgSgBg");
+	this.shape_13.setTransform(119.5,-50.7);
 
 	this.shape_14 = new cjs.Shape();
 	this.shape_14.graphics.f("#FFFFFF").s().p("AgRAeIAAg7IAjAAIAAA7g");
-	this.shape_14.setTransform(107.425,-55.2);
+	this.shape_14.setTransform(109.475,-55.2);
 
 	this.shape_15 = new cjs.Shape();
 	this.shape_15.graphics.f("#FFFFFF").s().p("AgaBLIAAg9Ig4hYIA9AAIAWAsIAXgsIA7AAIg7BYIAAA9g");
-	this.shape_15.setTransform(96.125,-50.7);
+	this.shape_15.setTransform(98.125,-50.7);
 
 	this.shape_16 = new cjs.Shape();
-	this.shape_16.graphics.f("#FFFFFF").s().p("AALBLIgdg1IgBAAIAAA1IgwAAIAAiVIBAAAQAKAAALACQALACAJAGQAIAFAFAKQAGAKAAANQgBAPgGAKQgHAKgMAFIAlA9gAgTgKIAJAAIAHgBIAEgCIAEgEQACgCAAgEQAAgEgBgCQgBgDgDgBIgEgCIgFAAIgMAAg");
-	this.shape_16.setTransform(81.45,-50.7);
+	this.shape_16.graphics.f("#FFFFFF").s().p("AALBLIgcg1IgCAAIAAA1IgxAAIAAiVIBBAAQAKAAALACQALACAJAGQAIAFAFAKQAGAKgBANQAAAPgGAKQgHAKgNAFIAmA9gAgTgKIAKAAIAFgBIAFgCQADgBABgDQACgCABgEQAAgEgCgCQgBgDgDgBIgEgCIgFAAIgMAAg");
+	this.shape_16.setTransform(83.45,-50.7);
 
 	this.shape_17 = new cjs.Shape();
 	this.shape_17.graphics.f("#FFFFFF").s().p("AAfBLIgIgWIgvAAIgHAWIg2AAIA8iVIA0AAIA7CVgAgMAPIAYAAIgMgkg");
-	this.shape_17.setTransform(64.975,-50.7);
+	this.shape_17.setTransform(66.975,-50.7);
 
 	this.shape_18 = new cjs.Shape();
 	this.shape_18.graphics.f("#FFFFFF").s().p("AgeBIQgNgEgJgJQgJgIgEgMQgEgMAAgNIAAhaIAyAAIAABUQAAAMAFAFQAFAHAJAAQAKAAAFgHQAFgFAAgMIAAhUIAyAAIAABaQAAANgFAMQgEAMgJAIQgJAJgNAEQgNAFgRAAQgSAAgMgFg");
-	this.shape_18.setTransform(48.575,-50.5);
+	this.shape_18.setTransform(50.575,-50.5);
 
 	this.shape_19 = new cjs.Shape();
 	this.shape_19.graphics.f("#FFFFFF").s().p("AASBLIgohHIgBAAIACBHIgwAAIAAiVIAyAAIAqBLIABAAIgChLIAwAAIAACVg");
-	this.shape_19.setTransform(31.925,-50.7);
+	this.shape_19.setTransform(33.925,-50.7);
 
 	this.shape_20 = new cjs.Shape();
 	this.shape_20.graphics.f("#FFFFFF").s().p("AAfBLIgIgWIgvAAIgHAWIg2AAIA8iVIA0AAIA7CVgAgMAPIAYAAIgMgkg");
-	this.shape_20.setTransform(15.325,-50.7);
+	this.shape_20.setTransform(17.325,-50.7);
 
 	this.shape_21 = new cjs.Shape();
-	this.shape_21.graphics.f("#FFFFFF").s().p("AgSBKQgKgDgGgEQgIgGgGgHQgEgHgCgIIAqgQIAEAGQACADADAAQAFgBABgDQACgDAAgFIAAhgIAzAAIAABdQAAAKgCALQgDALgGAJQgGAIgLAGQgLAFgRAAQgJAAgJgDg");
-	this.shape_21.setTransform(0.2,-50.5);
+	this.shape_21.graphics.f("#FFFFFF").s().p("AgSBKQgJgDgIgEQgHgGgFgHQgGgHgBgIIArgQIADAGQACADAEAAQADgBACgDQACgDAAgFIAAhgIAyAAIAABdQAAAKgBALQgDALgGAJQgHAIgKAGQgLAFgRAAQgJAAgJgDg");
+	this.shape_21.setTransform(2.2,-50.5);
 
 	this.shape_22 = new cjs.Shape();
 	this.shape_22.graphics.f("#FFFFFF").s().p("AASBLIgohHIgBAAIACBHIgwAAIAAiVIAyAAIAqBLIABAAIgChLIAwAAIAACVg");
-	this.shape_22.setTransform(-18.725,-50.7);
+	this.shape_22.setTransform(-16.725,-50.7);
 
 	this.shape_23 = new cjs.Shape();
-	this.shape_23.graphics.f("#FFFFFF").s().p("AggBJQgPgFgMgKQgLgLgGgPQgHgPABgRQgBgSAHgPQAGgOALgKQAMgKAPgGQAPgFARAAQASAAAPAFQAPAGALAKQALAKAHAOQAGAPAAASQAAARgGAPQgHAPgLALQgLAKgPAFQgPAGgSAAQgRAAgPgGgAgLgdQgFABgFAEQgDAFgCAGQgCAGAAAHQAAAGACAHQACAGADAFQAFAEAFACQAFACAGABQAHgBAEgCQAGgCAEgEQAEgFADgGQABgHAAgGQAAgHgBgGQgDgGgEgFQgEgEgGgBQgEgDgHAAQgGAAgFADg");
-	this.shape_23.setTransform(-36.15,-50.7);
+	this.shape_23.graphics.f("#FFFFFF").s().p("AggBJQgPgFgMgKQgKgLgHgPQgGgPAAgRQAAgSAGgPQAHgOAKgKQAMgKAPgGQAPgFARAAQARAAAQAFQAPAGAMAKQAKAKAHAOQAHAPgBASQABARgHAPQgHAPgKALQgMAKgPAFQgQAGgRAAQgRAAgPgGgAgLgdQgFABgEAEQgEAFgDAGQgBAGAAAHQAAAGABAHQADAGAEAFQAEAEAFACQAGACAFABQAGgBAFgCQAGgCAEgEQAEgFACgGQACgHAAgGQAAgHgCgGQgCgGgEgFQgEgEgGgBQgFgDgGAAQgFAAgGADg");
+	this.shape_23.setTransform(-34.15,-50.7);
 
 	this.shape_24 = new cjs.Shape();
-	this.shape_24.graphics.f("#FFFFFF").s().p("AgYBLIAAhqIglAAIAAgrIB7AAIAAArIgkAAIAABqg");
-	this.shape_24.setTransform(-56.85,-50.7);
+	this.shape_24.graphics.f("#FFFFFF").s().p("AASBLIgohHIgBAAIACBHIgwAAIAAiVIAyAAIAqBLIABAAIgChLIAwAAIAACVg");
+	this.shape_24.setTransform(-56.875,-50.7);
 
 	this.shape_25 = new cjs.Shape();
 	this.shape_25.graphics.f("#FFFFFF").s().p("AgYBLIAAiVIAxAAIAACVg");
-	this.shape_25.setTransform(-67.15,-50.7);
+	this.shape_25.setTransform(-69.2,-50.7);
 
 	this.shape_26 = new cjs.Shape();
-	this.shape_26.graphics.f("#FFFFFF").s().p("AgYBLIAAhqIglAAIAAgrIB7AAIAAArIgkAAIAABqg");
-	this.shape_26.setTransform(-82.75,-50.7);
+	this.shape_26.graphics.f("#FFFFFF").s().p("AgYBLIAAhqIglAAIAAgrIB7AAIAAArIglAAIAABqg");
+	this.shape_26.setTransform(-84.8,-50.7);
 
 	this.shape_27 = new cjs.Shape();
 	this.shape_27.graphics.f("#FFFFFF").s().p("Ag0BLIAAiVIBmAAIAAAqIg3AAIAAANIA0AAIAAAmIg0AAIAAAOIA6AAIAAAqg");
-	this.shape_27.setTransform(-95.175,-50.7);
+	this.shape_27.setTransform(-97.225,-50.7);
 
 	this.shape_28 = new cjs.Shape();
-	this.shape_28.graphics.f("#FFFFFF").s().p("AgUBJQgPgFgMgKQgLgKgGgPQgHgPABgSQgBgRAHgOQAGgQALgJQAMgLAOgGQAPgFAQAAQARAAAQAFQARAGAJAKIgdAkQgFgGgGgDQgGgEgKAAQgGAAgGADQgFADgEAEQgEAFgDAGQgDAGAAAHQAAAPAIAKQAIALARgBIAHAAIAFgBIAAgMIgYAAIAAgnIBEAAIAABRQgEADgIADIgOAEIgQAEIgRABQgRAAgPgGg");
-	this.shape_28.setTransform(-110.25,-50.7);
+	this.shape_28.graphics.f("#FFFFFF").s().p("AgUBJQgPgFgMgKQgLgKgGgPQgHgPAAgSQAAgRAHgOQAGgQALgJQAMgLAPgGQAOgFAQAAQARAAAQAFQARAGAJAKIgdAkQgFgGgGgDQgGgEgKAAQgGAAgGADQgFADgEAEQgFAFgDAGQgCAGAAAHQAAAPAIAKQAIALARgBIAHAAIAFgBIAAgMIgYAAIAAgnIBEAAIAABRQgFADgGADIgPAEIgRAEIgQABQgRAAgPgGg");
+	this.shape_28.setTransform(-112.25,-50.7);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape_28},{t:this.shape_27},{t:this.shape_26},{t:this.shape_25},{t:this.shape_24},{t:this.shape_23},{t:this.shape_22},{t:this.shape_21},{t:this.shape_20},{t:this.shape_19},{t:this.shape_18},{t:this.shape_17},{t:this.shape_16},{t:this.shape_15},{t:this.shape_14},{t:this.shape_13},{t:this.shape_12},{t:this.shape_11},{t:this.shape_10},{t:this.shape_9},{t:this.shape_8},{t:this.shape_7},{t:this.shape_6},{t:this.shape_5},{t:this.shape_4},{t:this.shape_3},{t:this.shape_2},{t:this.shape_1},{t:this.shape}]}).wait(1));
 
@@ -1068,7 +1068,7 @@ if (reversed == null) { reversed = false; }
 	this.instance_4.alpha = 0;
 	this.instance_4._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(278).to({_off:false},0).wait(1).to({regX:3.2,regY:-39.8,x:160.2,y:386.1,alpha:0.0037},0).wait(1).to({y:385.85,alpha:0.0167},0).wait(1).to({y:385.3,alpha:0.0435},0).wait(1).to({y:384.35,alpha:0.0919},0).wait(1).to({y:382.55,alpha:0.1816},0).wait(1).to({y:379.7,alpha:0.3248},0).wait(1).to({y:376.4,alpha:0.4878},0).wait(1).to({y:373.5,alpha:0.6345},0).wait(1).to({y:371.2,alpha:0.7499},0).wait(1).to({y:369.4,alpha:0.8388},0).wait(1).to({y:368,alpha:0.9088},0).wait(1).to({y:367.05,alpha:0.9564},0).wait(1).to({y:366.5,alpha:0.9834},0).wait(1).to({y:366.25,alpha:0.9964},0).wait(1).to({regX:2.3,regY:-61.3,x:159.3,y:344.7,alpha:1},0).wait(68).to({regX:3.2,regY:-39.8,x:160.2,y:366.25,alpha:0.9963},0).wait(1).to({y:366.5,alpha:0.9833},0).wait(1).to({y:367.05,alpha:0.9565},0).wait(1).to({y:368,alpha:0.9081},0).wait(1).to({y:369.8,alpha:0.8184},0).wait(1).to({y:372.65,alpha:0.6752},0).wait(1).to({y:375.95,alpha:0.5122},0).wait(1).to({y:378.85,alpha:0.3655},0).wait(1).to({y:381.15,alpha:0.2501},0).wait(1).to({y:382.95,alpha:0.1612},0).wait(1).to({y:384.35,alpha:0.0912},0).wait(1).to({y:385.3,alpha:0.0436},0).wait(1).to({y:385.85,alpha:0.0166},0).wait(1).to({y:386.1,alpha:0.0036},0).wait(1).to({regX:2.3,regY:-61.3,x:159.3,y:364.7,alpha:0},0).wait(1));
+	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(278).to({_off:false},0).wait(1).to({regX:3.3,regY:-39.8,x:160.3,y:386.1,alpha:0.0037},0).wait(1).to({y:385.85,alpha:0.0167},0).wait(1).to({y:385.3,alpha:0.0435},0).wait(1).to({y:384.35,alpha:0.0919},0).wait(1).to({y:382.55,alpha:0.1816},0).wait(1).to({y:379.7,alpha:0.3248},0).wait(1).to({y:376.4,alpha:0.4878},0).wait(1).to({y:373.5,alpha:0.6345},0).wait(1).to({y:371.2,alpha:0.7499},0).wait(1).to({y:369.4,alpha:0.8388},0).wait(1).to({y:368,alpha:0.9088},0).wait(1).to({y:367.05,alpha:0.9564},0).wait(1).to({y:366.5,alpha:0.9834},0).wait(1).to({y:366.25,alpha:0.9964},0).wait(1).to({regX:2.3,regY:-61.3,x:159.3,y:344.7,alpha:1},0).wait(68).to({regX:3.3,regY:-39.8,x:160.3,y:366.25,alpha:0.9963},0).wait(1).to({y:366.5,alpha:0.9833},0).wait(1).to({y:367.05,alpha:0.9565},0).wait(1).to({y:368,alpha:0.9081},0).wait(1).to({y:369.8,alpha:0.8184},0).wait(1).to({y:372.65,alpha:0.6752},0).wait(1).to({y:375.95,alpha:0.5122},0).wait(1).to({y:378.85,alpha:0.3655},0).wait(1).to({y:381.15,alpha:0.2501},0).wait(1).to({y:382.95,alpha:0.1612},0).wait(1).to({y:384.35,alpha:0.0912},0).wait(1).to({y:385.3,alpha:0.0436},0).wait(1).to({y:385.85,alpha:0.0166},0).wait(1).to({y:386.1,alpha:0.0036},0).wait(1).to({regX:2.3,regY:-61.3,x:159.3,y:364.7,alpha:0},0).wait(1));
 
 	// second_prize_mc
 	this.instance_5 = new lib.second_prize_mc();
